@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Prelim Grade Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background-color: #ffe6f0;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            background-color: #fff0f5;
+            padding: 25px;
+            border-radius: 15px;
+            width: 360px;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #d63384;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin: 6px 0;
+            border-radius: 8px;
+            border: 1px solid #f3a6c8;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #f48fb1;
+            border: none;
+            border-radius: 10px;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: #ec407a;
+        }
+
+        .output {
+            margin-top: 15px;
+            color: #880e4f;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>PerpCalc</h2>
+
+    <input type="number" id="attendance" placeholder="Attendance">
+    <input type="number" id="lab1" placeholder="Lab Work 1">
+    <input type="number" id="lab2" placeholder="Lab Work 2">
+    <input type="number" id="lab3" placeholder="Lab Work 3">
+
+    <button onclick="computeGrades()">Compute</button>
+
+    <div class="output" id="result"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
