@@ -1,3 +1,4 @@
+package MidtermActivity;
 public class Determinant3x3 {
 
     public static void main(String[] args) {
